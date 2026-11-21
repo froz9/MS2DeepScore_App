@@ -1,5 +1,5 @@
 streamlit
-matchms
+matchms<1.0
 ms2deepscore
 requests
 tqdm
